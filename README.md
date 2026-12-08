@@ -37,7 +37,7 @@ Programa para simular de manera muy simple una contestadora de telefono.
    - **(h)** El método `fueEscuchado()`, este verifica el valor actual del booleano `escuchado`.
 
 
-## 2 Contestadora.java
+## 2. Contestadora.java
 
 ## Descripción general
 Programa para ejecutar el programa de simular de manera muy simple una contestadora de telefono.
