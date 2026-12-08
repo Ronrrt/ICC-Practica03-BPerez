@@ -1,4 +1,4 @@
-# Introducción a Ciencias de la Computación — Práctica 1
+# Introducción a Ciencias de la Computación — Práctica 3
 
 ## 👥 Datos identificadores
 
